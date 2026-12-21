@@ -1,0 +1,7 @@
+sa_key_file    = "/путь/к/файлу/authorized_key.json"
+cloud_id       = ""
+folder_id      = ""
+sa_id          = ""
+s3_access_key  = ""
+s3_secret_key  = ""
+ssh_public_key = ""
